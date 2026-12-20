@@ -1,3 +1,4 @@
+Markdown
 # Simulação de Ataques de Força Bruta com Kali Linux e Medusa
 
 Projeto prático desenvolvido para o **Bootcamp Santander Cibersegurança (DIO)**. O objetivo é demonstrar, em ambiente controlado e isolado, como funcionam ataques de força bruta e *password spraying* contra os serviços **FTP**, **Web (DVWA)** e **SMB**, além de documentar medidas de prevenção e mitigação.
@@ -22,7 +23,6 @@ Antes de iniciar os testes de credenciais, foi realizada uma varredura com o **N
 
 ```bash
 nmap -sV -p 21,80,139,445 192.168.56.102
-
 21/tcp: FTP (vsftpd 2.3.4)
 
 80/tcp: HTTP (Apache / DVWA)
@@ -88,12 +88,3 @@ Documentação Oficial do Medusa
 Manual Oficial do Nmap
 
 DVWA - Damn Vulnerable Web Application
-
-
----
-
-**Descrição para colar lá na DIO ao clicar em "Entregar Projeto":**
-> Documentação prática sobre simulação de ataques de força bruta e password spraying com Kali Linux e Medusa (FTP, DVWA/Web e SMB), incluindo reconhecimento com Nmap, wordlists de teste e medidas de mitigação.
-
-**Link do seu repositório:**
-`[https://github.com/eternal-jhonata/io-brute-force-medusa](https://github.com/eternal-jhonata/io-brute-force-medusa)`[cite: 11]
